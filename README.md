@@ -16,7 +16,7 @@ The stable catalog supplies five engines to compatible ClicknTranslate clients s
 
 Argos includes four directions, English ↔ Russian and English ↔ Arabic. Hy-MT downloads its 1.13 GB model separately. EasyOCR uses CPU Torch 2.2.2 on Intel Macs and 2.14.1 on Linux and Apple Silicon. Tesseract includes the text and TSV configurations needed for area and full-screen OCR.
 
-[Runtime archives and source files](https://github.com/jabrailkhalil/clickntranslate-components/releases/tag/posix-engines-r2) · [Native checks and hashes](verification/posix-r1/approval.json)
+[Runtime archives and source files](https://github.com/jabrailkhalil/clickntranslate-components/releases/tag/posix-engines-r2) · [Native checks and hashes](verification/posix-r1/approval.json) · [Live download verification](verification/posix-r1/production.json)
 
 ## Publication
 

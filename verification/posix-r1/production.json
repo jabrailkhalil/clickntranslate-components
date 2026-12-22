@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-22T20:29:50.700779+00:00",
+  "release": "https://github.com/jabrailkhalil/clickntranslate-components/releases/tag/posix-engines-r2",
+  "metadata": "https://jabrailkhalil.github.io/clickntranslate-components/metadata/",
+  "targets": "https://jabrailkhalil.github.io/clickntranslate-components/targets/",
+  "deployment": "https://github.com/jabrailkhalil/clickntranslate-components/actions/runs/51161716340",
+  "commit": "3b94ec47760317ee6ac4af04ba7e37f425eaa206",
+  "catalog_revision": 5,
+  "catalog_sha256": "31b66f2fb4f9daa91e4decc33b74f3f4cb0f005606f77e2303fe3e2ee763e41b",
+  "timestamp_version": 68,
+  "downloads": {
+    "run": "https://github.com/jabrailkhalil/clickntranslate-components/actions/runs/51161994981",
+    "client": "6eb135c7285f4a208026c3387831932021050c0e",
+    "unique_objects": 168,
+    "bytes": 5107447104,
+    "verified_by_size_and_sha256": true,
+    "identical_to_candidate": true
+  },
+  "selection": {
+    "clients": [
+      "6eb135c7285f4a208026c3387831932021050c0e",
+      "94ef021f3ac9af121a063f8dcf5a945f1749e0d5"
+    ],
+    "results": [
+      {
+        "app": "1.8.3",
+        "stage": "live",
+        "available": 20,
+        "languages": 852,
+        "unsupported_excluded": 45,
+        "from_revision": 4,
+        "to_revision": 5
+      },
+      {
+        "app": "1.8.4",
+        "stage": "live",
+        "available": 20,
+        "languages": 852,
+        "unsupported_excluded": 45,
+        "from_revision": 4,
+        "to_revision": 5
+      }
+    ],
+    "method": "The normal public metadata URLs and embedded trust root were used for fresh stores and revision 4 upgrades. The client checked the engine picker against Linux x64, macOS Apple Silicon, macOS Intel and Windows x64 targets, and excluded unsupported combinations. The language counts refer to catalog selections, not translation quality."
+  },
+  "native_tests": "https://github.com/jabrailkhalil/clickntranslate-components/actions/runs/51157197293"
+}
