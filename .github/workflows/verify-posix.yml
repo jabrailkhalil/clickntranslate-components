@@ -43,6 +43,10 @@ jobs:
           python-version: '3.12'
           cache: pip
           cache-dependency-path: application/tools/requirements/${{ matrix.os }}.txt
+      - name: Match the Qt bindings of the verified desktop build
+        run: |
+          echo 'PyQt5==5.15.11' > "$RUNNER_TEMP/desktop-qa.txt"
+          echo "PIP_CONSTRAINT=$RUNNER_TEMP/desktop-qa.txt" >> "$GITHUB_ENV"
       - name: Install Linux test dependencies
         if: runner.os == 'Linux'
         working-directory: application
