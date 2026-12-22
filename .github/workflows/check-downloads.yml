@@ -1,0 +1,36 @@
+name: Check component downloads with the desktop client
+on:
+  push:
+    branches: [native-engine-delivery]
+    paths: ['scripts/check_posix_downloads.py', '.github/workflows/check-downloads.yml', 'verification/posix-r1/fixture.json']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  download:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: jabrailkhalil/clickntranslate
+          ref: 6eb135c7285f4a208026c3387831932021050c0e
+          path: application
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - name: Fetch and verify all Linux and macOS objects once
+        env:
+          PYTHONPATH: application/src
+          PYTHONUNBUFFERED: '1'
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ]; then
+            python scripts/check_posix_downloads.py
+          else
+            python scripts/check_posix_downloads.py verification/posix-r1/fixture.json
+          fi
