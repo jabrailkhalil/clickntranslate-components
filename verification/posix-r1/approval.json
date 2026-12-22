@@ -1,0 +1,1155 @@
+{
+  "date": "2026-12-22T20:26:18.541600+00:00",
+  "catalog_revision": 5,
+  "catalog_sha256": "31b66f2fb4f9daa91e4decc33b74f3f4cb0f005606f77e2303fe3e2ee763e41b",
+  "base_revision": 4,
+  "channel": "stable",
+  "release": "https://github.com/jabrailkhalil/clickntranslate-components/releases/tag/posix-engines-r2",
+  "trial_catalog_sha256": "0c02b6498efe5cb619d4c8bd5a08d105e03fbf2c8895290156a2cf6d170cd1d6",
+  "test_run": "https://github.com/jabrailkhalil/clickntranslate-components/actions/runs/51157197293",
+  "test_commit": "1129e49474ec31b87c93ad79d74febf30f09742b",
+  "clients": {
+    "frozen": "6eb135c7285f4a208026c3387831932021050c0e",
+    "reopen_from_source": "94ef021f3ac9af121a063f8dcf5a945f1749e0d5"
+  },
+  "method": "Frozen 1.8.3 application with a QA-only entry point and isolated trust fixture. Cold installation from public HTTPS with the normal component store and actual inference. The 1.8.4 source client opens the same store and exercises all five processes again. Publication only adds validation results to the tested catalog entries.",
+  "scope": "Synthetic English OCR, text positions and Tesseract plain mode. English to Russian translation. URL probes check availability and length, not inference for every language. Supported minima are compatibility gates, not a list of tested OS versions.",
+  "package_changes": [
+    "Tesseract includes text and layout configurations from the 5.5.3 source archive.",
+    "Intel Argos, RapidOCR and EasyOCR use same-version NumPy or SciPy wheels with older deployment targets."
+  ],
+  "url_checks": {
+    "total": 168,
+    "by_host": {
+      "huggingface.co": 3,
+      "github.com": 30,
+      "argos-net.com": 4,
+      "www.modelscope.cn": 7,
+      "raw.githubusercontent.com": 124
+    }
+  },
+  "profiles": {
+    "verify (linux, x86_64, ubuntu-24.04)": {
+      "id": 157992728553,
+      "status": "success",
+      "reports": [
+        {
+          "status": "passed",
+          "version": "1.8.3",
+          "target": {
+            "os": "linux",
+            "arch": "x86_64",
+            "os_version": "7.0.0",
+            "libc": "glibc",
+            "libc_version": "2.39"
+          },
+          "frozen": true,
+          "engines": {
+            "argos": {
+              "bundle": "argos-linux-x64-stable-r1",
+              "selected": [
+                "ar__en",
+                "en__ar",
+                "en__ru",
+                "ru__en"
+              ],
+              "sample": "Привет, мир!",
+              "managed_child": "runtime/python/bin/python3.12",
+              "ok": true,
+              "seconds": 16.96
+            },
+            "tesseract": {
+              "bundle": "tesseract-linux-x64-stable-r1",
+              "selected": [
+                "ara",
+                "eng",
+                "rus"
+              ],
+              "plain": "NATIVE OCR CHECK",
+              "sample": "NATIVE OCR CHECK",
+              "managed_child": "runtime/bin/tesseract",
+              "ok": true,
+              "seconds": 1.22
+            },
+            "rapidocr": {
+              "bundle": "rapidocr-linux-x64-stable-r1",
+              "selected": [
+                "ar",
+                "be",
+                "bg",
+                "cs",
+                "da",
+                "de",
+                "en",
+                "es",
+                "fa",
+                "fi",
+                "fr",
+                "hr",
+                "hu",
+                "id",
+                "it",
+                "mk",
+                "ms",
+                "nl",
+                "no",
+                "pl",
+                "ps",
+                "pt",
+                "ro",
+                "ru",
+                "sk",
+                "sl",
+                "sr",
+                "sv",
+                "tr",
+                "uk",
+                "ur",
+                "vi",
+                "zh"
+              ],
+              "sample": "NATIVE OCR CHECK",
+              "managed_child": "runtime/python/bin/python3.12",
+              "ok": true,
+              "seconds": 21.68
+            },
+            "easyocr": {
+              "bundle": "easyocr-linux-x64-stable-r1",
+              "selected": [
+                "arabic",
+                "cyrillic_g2",
+                "english_g2"
+              ],
+              "sample": "NATIVE OCR CHECK",
+              "managed_child": "runtime/python/bin/python3.12",
+              "ok": true,
+              "seconds": 51.82
+            },
+            "hymt": {
+              "bundle": "hymt-linux-x64-stable-r1",
+              "selected": [
+                "ar",
+                "bn",
+                "bo",
+                "cs",
+                "de",
+                "en",
+                "es",
+                "fa",
+                "fr",
+                "gu",
+                "he",
+                "hi",
+                "id",
+                "it",
+                "ja",
+                "kk",
+                "km",
+                "ko",
+                "mn",
+                "mr",
+                "ms",
+                "my",
+                "nl",
+                "pl",
+                "pt",
+                "ru",
+                "ta",
+                "te",
+                "th",
+                "tl",
+                "tr",
+                "ug",
+                "uk",
+                "ur",
+                "vi",
+                "yue",
+                "zh",
+                "zh-Hant"
+              ],
+              "sample": "Привет, мир!",
+              "managed_child": "runtime/bin/llama-cli",
+              "ok": true,
+              "seconds": 27.33
+            }
+          },
+          "error": null
+        },
+        {
+          "status": "passed",
+          "version": "1.8.4",
+          "target": {
+            "os": "linux",
+            "arch": "x86_64",
+            "os_version": "7.0.0",
+            "libc": "glibc",
+            "libc_version": "2.39"
+          },
+          "frozen": false,
+          "engines": {
+            "argos": {
+              "bundle": "argos-linux-x64-stable-r1",
+              "selected": [
+                "ar__en",
+                "en__ar",
+                "en__ru",
+                "ru__en"
+              ],
+              "sample": "Привет, мир!",
+              "managed_child": "runtime/python/bin/python3.12",
+              "ok": true,
+              "seconds": 0.57
+            },
+            "tesseract": {
+              "bundle": "tesseract-linux-x64-stable-r1",
+              "selected": [
+                "ara",
+                "eng",
+                "rus"
+              ],
+              "plain": "NATIVE OCR CHECK",
+              "sample": "NATIVE OCR CHECK",
+              "managed_child": "runtime/bin/tesseract",
+              "ok": true,
+              "seconds": 0.22
+            },
+            "rapidocr": {
+              "bundle": "rapidocr-linux-x64-stable-r1",
+              "selected": [
+                "ar",
+                "be",
+                "bg",
+                "cs",
+                "da",
+                "de",
+                "en",
+                "es",
+                "fa",
+                "fi",
+                "fr",
+                "hr",
+                "hu",
+                "id",
+                "it",
+                "mk",
+                "ms",
+                "nl",
+                "no",
+                "pl",
+                "ps",
+                "pt",
+                "ro",
+                "ru",
+                "sk",
+                "sl",
+                "sr",
+                "sv",
+                "tr",
+                "uk",
+                "ur",
+                "vi",
+                "zh"
+              ],
+              "sample": "NATIVE OCR CHECK",
+              "managed_child": "runtime/python/bin/python3.12",
+              "ok": true,
+              "seconds": 2.1
+            },
+            "easyocr": {
+              "bundle": "easyocr-linux-x64-stable-r1",
+              "selected": [
+                "arabic",
+                "cyrillic_g2",
+                "english_g2"
+              ],
+              "sample": "NATIVE OCR CHECK",
+              "managed_child": "runtime/python/bin/python3.12",
+              "ok": true,
+              "seconds": 6.29
+            },
+            "hymt": {
+              "bundle": "hymt-linux-x64-stable-r1",
+              "selected": [
+                "ar",
+                "bn",
+                "bo",
+                "cs",
+                "de",
+                "en",
+                "es",
+                "fa",
+                "fr",
+                "gu",
+                "he",
+                "hi",
+                "id",
+                "it",
+                "ja",
+                "kk",
+                "km",
+                "ko",
+                "mn",
+                "mr",
+                "ms",
+                "my",
+                "nl",
+                "pl",
+                "pt",
+                "ru",
+                "ta",
+                "te",
+                "th",
+                "tl",
+                "tr",
+                "ug",
+                "uk",
+                "ur",
+                "vi",
+                "yue",
+                "zh",
+                "zh-Hant"
+              ],
+              "sample": "Привет, мир!",
+              "managed_child": "runtime/bin/llama-cli",
+              "ok": true,
+              "seconds": 4.42
+            }
+          },
+          "error": null
+        }
+      ]
+    },
+    "verify (macos, arm64, macos-15)": {
+      "id": 157992728757,
+      "status": "success",
+      "reports": [
+        {
+          "status": "passed",
+          "version": "1.8.3",
+          "target": {
+            "os": "macos",
+            "arch": "arm64",
+            "os_version": "15.8.3"
+          },
+          "frozen": true,
+          "engines": {
+            "argos": {
+              "bundle": "argos-macos-arm64-stable-r1",
+              "selected": [
+                "ar__en",
+                "en__ar",
+                "en__ru",
+                "ru__en"
+              ],
+              "sample": "Привет, мир!",
+              "managed_child": "runtime/python/bin/python3.12",
+              "ok": true,
+              "seconds": 19.21
+            },
+            "tesseract": {
+              "bundle": "tesseract-macos-arm64-stable-r1",
+              "selected": [
+                "ara",
+                "eng",
+                "rus"
+              ],
+              "plain": "NATIVE OCR CHECK",
+              "sample": "NATIVE OCR CHECK",
+              "managed_child": "runtime/bin/tesseract",
+              "ok": true,
+              "seconds": 2.24
+            },
+            "rapidocr": {
+              "bundle": "rapidocr-macos-arm64-stable-r1",
+              "selected": [
+                "ar",
+                "be",
+                "bg",
+                "cs",
+                "da",
+                "de",
+                "en",
+                "es",
+                "fa",
+                "fi",
+                "fr",
+                "hr",
+                "hu",
+                "id",
+                "it",
+                "mk",
+                "ms",
+                "nl",
+                "no",
+                "pl",
+                "ps",
+                "pt",
+                "ro",
+                "ru",
+                "sk",
+                "sl",
+                "sr",
+                "sv",
+                "tr",
+                "uk",
+                "ur",
+                "vi",
+                "zh"
+              ],
+              "sample": "NATIVE OCR CHECK",
+              "managed_child": "runtime/python/bin/python3.12",
+              "ok": true,
+              "seconds": 21.73
+            },
+            "easyocr": {
+              "bundle": "easyocr-macos-arm64-stable-r1",
+              "selected": [
+                "arabic",
+                "cyrillic_g2",
+                "english_g2"
+              ],
+              "sample": "NATIVE OCR CHECK",
+              "managed_child": "runtime/python/bin/python3.12",
+              "ok": true,
+              "seconds": 58.12
+            },
+            "hymt": {
+              "bundle": "hymt-macos-arm64-stable-r1",
+              "selected": [
+                "ar",
+                "bn",
+                "bo",
+                "cs",
+                "de",
+                "en",
+                "es",
+                "fa",
+                "fr",
+                "gu",
+                "he",
+                "hi",
+                "id",
+                "it",
+                "ja",
+                "kk",
+                "km",
+                "ko",
+                "mn",
+                "mr",
+                "ms",
+                "my",
+                "nl",
+                "pl",
+                "pt",
+                "ru",
+                "ta",
+                "te",
+                "th",
+                "tl",
+                "tr",
+                "ug",
+                "uk",
+                "ur",
+                "vi",
+                "yue",
+                "zh",
+                "zh-Hant"
+              ],
+              "sample": "Привет, мир!",
+              "managed_child": "runtime/bin/llama-cli",
+              "ok": true,
+              "seconds": 35.19
+            }
+          },
+          "error": null
+        },
+        {
+          "status": "passed",
+          "version": "1.8.4",
+          "target": {
+            "os": "macos",
+            "arch": "arm64",
+            "os_version": "15.8.3"
+          },
+          "frozen": false,
+          "engines": {
+            "argos": {
+              "bundle": "argos-macos-arm64-stable-r1",
+              "selected": [
+                "ar__en",
+                "en__ar",
+                "en__ru",
+                "ru__en"
+              ],
+              "sample": "Привет, мир!",
+              "managed_child": "runtime/python/bin/python3.12",
+              "ok": true,
+              "seconds": 0.93
+            },
+            "tesseract": {
+              "bundle": "tesseract-macos-arm64-stable-r1",
+              "selected": [
+                "ara",
+                "eng",
+                "rus"
+              ],
+              "plain": "NATIVE OCR CHECK",
+              "sample": "NATIVE OCR CHECK",
+              "managed_child": "runtime/bin/tesseract",
+              "ok": true,
+              "seconds": 0.33
+            },
+            "rapidocr": {
+              "bundle": "rapidocr-macos-arm64-stable-r1",
+              "selected": [
+                "ar",
+                "be",
+                "bg",
+                "cs",
+                "da",
+                "de",
+                "en",
+                "es",
+                "fa",
+                "fi",
+                "fr",
+                "hr",
+                "hu",
+                "id",
+                "it",
+                "mk",
+                "ms",
+                "nl",
+                "no",
+                "pl",
+                "ps",
+                "pt",
+                "ro",
+                "ru",
+                "sk",
+                "sl",
+                "sr",
+                "sv",
+                "tr",
+                "uk",
+                "ur",
+                "vi",
+                "zh"
+              ],
+              "sample": "NATIVE OCR CHECK",
+              "managed_child": "runtime/python/bin/python3.12",
+              "ok": true,
+              "seconds": 4.42
+            },
+            "easyocr": {
+              "bundle": "easyocr-macos-arm64-stable-r1",
+              "selected": [
+                "arabic",
+                "cyrillic_g2",
+                "english_g2"
+              ],
+              "sample": "NATIVE OCR CHECK",
+              "managed_child": "runtime/python/bin/python3.12",
+              "ok": true,
+              "seconds": 11.3
+            },
+            "hymt": {
+              "bundle": "hymt-macos-arm64-stable-r1",
+              "selected": [
+                "ar",
+                "bn",
+                "bo",
+                "cs",
+                "de",
+                "en",
+                "es",
+                "fa",
+                "fr",
+                "gu",
+                "he",
+                "hi",
+                "id",
+                "it",
+                "ja",
+                "kk",
+                "km",
+                "ko",
+                "mn",
+                "mr",
+                "ms",
+                "my",
+                "nl",
+                "pl",
+                "pt",
+                "ru",
+                "ta",
+                "te",
+                "th",
+                "tl",
+                "tr",
+                "ug",
+                "uk",
+                "ur",
+                "vi",
+                "yue",
+                "zh",
+                "zh-Hant"
+              ],
+              "sample": "Привет, мир!",
+              "managed_child": "runtime/bin/llama-cli",
+              "ok": true,
+              "seconds": 4.78
+            }
+          },
+          "error": null
+        }
+      ]
+    },
+    "verify (macos, x86_64, macos-15-intel)": {
+      "id": 157992727984,
+      "status": "success",
+      "reports": [
+        {
+          "status": "passed",
+          "version": "1.8.3",
+          "target": {
+            "os": "macos",
+            "arch": "x86_64",
+            "os_version": "15.8.3"
+          },
+          "frozen": true,
+          "engines": {
+            "argos": {
+              "bundle": "argos-macos-x64-stable-r1",
+              "selected": [
+                "ar__en",
+                "en__ar",
+                "en__ru",
+                "ru__en"
+              ],
+              "sample": "Привет, мир!",
+              "managed_child": "runtime/python/bin/python3.12",
+              "ok": true,
+              "seconds": 77.95
+            },
+            "tesseract": {
+              "bundle": "tesseract-macos-x64-stable-r1",
+              "selected": [
+                "ara",
+                "eng",
+                "rus"
+              ],
+              "plain": "NATIVE OCR CHECK",
+              "sample": "NATIVE OCR CHECK",
+              "managed_child": "runtime/bin/tesseract",
+              "ok": true,
+              "seconds": 2.68
+            },
+            "rapidocr": {
+              "bundle": "rapidocr-macos-x64-stable-r1",
+              "selected": [
+                "ar",
+                "be",
+                "bg",
+                "cs",
+                "da",
+                "de",
+                "en",
+                "es",
+                "fa",
+                "fi",
+                "fr",
+                "hr",
+                "hu",
+                "id",
+                "it",
+                "mk",
+                "ms",
+                "nl",
+                "no",
+                "pl",
+                "ps",
+                "pt",
+                "ro",
+                "ru",
+                "sk",
+                "sl",
+                "sr",
+                "sv",
+                "tr",
+                "uk",
+                "ur",
+                "vi",
+                "zh"
+              ],
+              "sample": "NATIVE OCR CHECK",
+              "managed_child": "runtime/python/bin/python3.12",
+              "ok": true,
+              "seconds": 64.5
+            },
+            "easyocr": {
+              "bundle": "easyocr-macos-x64-stable-r1",
+              "selected": [
+                "arabic",
+                "cyrillic_g2",
+                "english_g2"
+              ],
+              "sample": "NATIVE OCR CHECK",
+              "managed_child": "runtime/python/bin/python3.12",
+              "ok": true,
+              "seconds": 120.49
+            },
+            "hymt": {
+              "bundle": "hymt-macos-x64-stable-r1",
+              "selected": [
+                "ar",
+                "bn",
+                "bo",
+                "cs",
+                "de",
+                "en",
+                "es",
+                "fa",
+                "fr",
+                "gu",
+                "he",
+                "hi",
+                "id",
+                "it",
+                "ja",
+                "kk",
+                "km",
+                "ko",
+                "mn",
+                "mr",
+                "ms",
+                "my",
+                "nl",
+                "pl",
+                "pt",
+                "ru",
+                "ta",
+                "te",
+                "th",
+                "tl",
+                "tr",
+                "ug",
+                "uk",
+                "ur",
+                "vi",
+                "yue",
+                "zh",
+                "zh-Hant"
+              ],
+              "sample": "Привет, мир!",
+              "managed_child": "runtime/bin/llama-cli",
+              "ok": true,
+              "seconds": 141.16
+            }
+          },
+          "error": null
+        },
+        {
+          "status": "passed",
+          "version": "1.8.4",
+          "target": {
+            "os": "macos",
+            "arch": "x86_64",
+            "os_version": "15.8.3"
+          },
+          "frozen": false,
+          "engines": {
+            "argos": {
+              "bundle": "argos-macos-x64-stable-r1",
+              "selected": [
+                "ar__en",
+                "en__ar",
+                "en__ru",
+                "ru__en"
+              ],
+              "sample": "Привет, мир!",
+              "managed_child": "runtime/python/bin/python3.12",
+              "ok": true,
+              "seconds": 8.08
+            },
+            "tesseract": {
+              "bundle": "tesseract-macos-x64-stable-r1",
+              "selected": [
+                "ara",
+                "eng",
+                "rus"
+              ],
+              "plain": "NATIVE OCR CHECK",
+              "sample": "NATIVE OCR CHECK",
+              "managed_child": "runtime/bin/tesseract",
+              "ok": true,
+              "seconds": 0.45
+            },
+            "rapidocr": {
+              "bundle": "rapidocr-macos-x64-stable-r1",
+              "selected": [
+                "ar",
+                "be",
+                "bg",
+                "cs",
+                "da",
+                "de",
+                "en",
+                "es",
+                "fa",
+                "fi",
+                "fr",
+                "hr",
+                "hu",
+                "id",
+                "it",
+                "mk",
+                "ms",
+                "nl",
+                "no",
+                "pl",
+                "ps",
+                "pt",
+                "ro",
+                "ru",
+                "sk",
+                "sl",
+                "sr",
+                "sv",
+                "tr",
+                "uk",
+                "ur",
+                "vi",
+                "zh"
+              ],
+              "sample": "NATIVE OCR CHECK",
+              "managed_child": "runtime/python/bin/python3.12",
+              "ok": true,
+              "seconds": 14.55
+            },
+            "easyocr": {
+              "bundle": "easyocr-macos-x64-stable-r1",
+              "selected": [
+                "arabic",
+                "cyrillic_g2",
+                "english_g2"
+              ],
+              "sample": "NATIVE OCR CHECK",
+              "managed_child": "runtime/python/bin/python3.12",
+              "ok": true,
+              "seconds": 9.26
+            },
+            "hymt": {
+              "bundle": "hymt-macos-x64-stable-r1",
+              "selected": [
+                "ar",
+                "bn",
+                "bo",
+                "cs",
+                "de",
+                "en",
+                "es",
+                "fa",
+                "fr",
+                "gu",
+                "he",
+                "hi",
+                "id",
+                "it",
+                "ja",
+                "kk",
+                "km",
+                "ko",
+                "mn",
+                "mr",
+                "ms",
+                "my",
+                "nl",
+                "pl",
+                "pt",
+                "ru",
+                "ta",
+                "te",
+                "th",
+                "tl",
+                "tr",
+                "ug",
+                "uk",
+                "ur",
+                "vi",
+                "yue",
+                "zh",
+                "zh-Hant"
+              ],
+              "sample": "Привет, мир!",
+              "managed_child": "runtime/bin/llama-cli",
+              "ok": true,
+              "seconds": 6.04
+            }
+          },
+          "error": null
+        }
+      ]
+    }
+  },
+  "assets": [
+    {
+      "id": "argos-linux-x64-stable-r1",
+      "file": "argos-linux-x64-runtime.zip",
+      "size": 95976066,
+      "sha256": "98174c71a67077ba0ea4e10078215a2a913caf0a0c8b0d11ee59d523a1a8b830",
+      "original_sha256": "32ea3cc24cace19ea13dc99225352311d4ecd3e551c880c657929c4277ed6fed",
+      "job": "https://github.com/jabrailkhalil/clickntranslate-components/actions/runs/40362624303/job/121711859066"
+    },
+    {
+      "id": "argos-macos-arm64-stable-r1",
+      "file": "argos-macos-arm64-runtime.zip",
+      "size": 27398242,
+      "sha256": "74e8810e7be9874b70065456b50f9055ff9f5e12973c9ec6144e9903adb44828",
+      "original_sha256": "7a520078e9d5f891ae8f4c6ea32ac20c669444eb098142118bc5c6a4bb933c71",
+      "job": "https://github.com/jabrailkhalil/clickntranslate-components/actions/runs/40361445306/job/121707729400"
+    },
+    {
+      "id": "argos-macos-x64-stable-r1",
+      "file": "argos-macos-x64-ventura-runtime.zip",
+      "size": 55374549,
+      "sha256": "8a98ac891b3d788dda8e930e3d893c70ddd675909d4310cc62ffef34fef25d83",
+      "original_sha256": "9348f8659be6d5b54815b51d578a8acf3268b7d24f7b7464e23ce690696e9446",
+      "job": "https://github.com/jabrailkhalil/clickntranslate-components/actions/runs/40361445306/job/121707729550"
+    },
+    {
+      "id": "easyocr-linux-x64-stable-r1",
+      "file": "easyocr-linux-x64-runtime.zip",
+      "size": 385881755,
+      "sha256": "70b8850937fc809791b34e4f4190ad0eeea87f6b67ebe905d2dcf4a90f66cb04",
+      "original_sha256": "142d83666c290317e1cc8d0931ab997a97ca7d5b3ad107dac211c656519feb75",
+      "job": "https://github.com/jabrailkhalil/clickntranslate-components/actions/runs/40362624303/job/121711859202"
+    },
+    {
+      "id": "easyocr-macos-arm64-stable-r1",
+      "file": "easyocr-macos-arm64-runtime.zip",
+      "size": 243741429,
+      "sha256": "9ea7aa973d61ab9e7609d5b6966452a7aa5f8fb58fa0792566d51976d6907a38",
+      "original_sha256": "42d469a8b94eeff61f97663724a87be47288041ed11ecbc8cc0e6e8a0fa420bb",
+      "job": "https://github.com/jabrailkhalil/clickntranslate-components/actions/runs/40361445306/job/121707729520"
+    },
+    {
+      "id": "easyocr-macos-x64-stable-r1",
+      "file": "easyocr-macos-x64-ventura-runtime.zip",
+      "size": 342912954,
+      "sha256": "feea6e87dd9010043601134b9efc0f9fd7cac48b0657503eab383af067f51c85",
+      "original_sha256": "9cfb882f41e81aa89941140f387ddec867e17181d7be93c987dfab60ad767ddc",
+      "job": "https://github.com/jabrailkhalil/clickntranslate-components/actions/runs/40361445306/job/121707729464"
+    },
+    {
+      "id": "hymt-linux-x64-stable-r1",
+      "file": "hymt-linux-x64-runtime.zip",
+      "size": 9870331,
+      "sha256": "8717b3c604edc56884069fb062e48f0189870994bc6a8111eee14f2cd3550766",
+      "original_sha256": "c4949536347329ec1ef8aaf20c4b13c45b17e5ccc05d580c767307b18f15dad3",
+      "job": "https://github.com/jabrailkhalil/clickntranslate-components/actions/runs/40361445306/job/121707729487"
+    },
+    {
+      "id": "hymt-macos-arm64-stable-r1",
+      "file": "hymt-macos-arm64-runtime.zip",
+      "size": 8451235,
+      "sha256": "d6eca77252faf21294c53e6431ae55884a5320aa3996e1fb4bf008b47a30401a",
+      "original_sha256": "a1b7bc31bd5c0972bcf25310b1e93866d05917d5274accf30a75675f06f13859",
+      "job": "https://github.com/jabrailkhalil/clickntranslate-components/actions/runs/40361445306/job/121707729458"
+    },
+    {
+      "id": "hymt-macos-x64-stable-r1",
+      "file": "hymt-macos-x64-runtime.zip",
+      "size": 8528618,
+      "sha256": "ed90f14563f9205b9fc682ce3a90e1725240d93f41f30d386af3f7b5c35832a4",
+      "original_sha256": "0bad8d2d9ce2ea7ffd5f6237405a563a0a7bc3dbc6fa1617d25deb8d13d0dc18",
+      "job": "https://github.com/jabrailkhalil/clickntranslate-components/actions/runs/40361445306/job/121707729925"
+    },
+    {
+      "id": "rapidocr-linux-x64-stable-r1",
+      "file": "rapidocr-linux-x64-runtime.zip",
+      "size": 176075424,
+      "sha256": "237317a11aec808151808ba80b13829427cad46345325e4b866f03a4843f2bb9",
+      "original_sha256": "27d5618cf4e894fdd3906a6a2cfedd0a6e8bcd8e322fc286aaa84160fcf85e23",
+      "job": "https://github.com/jabrailkhalil/clickntranslate-components/actions/runs/40362624303/job/121711859259"
+    },
+    {
+      "id": "rapidocr-macos-arm64-stable-r1",
+      "file": "rapidocr-macos-arm64-runtime.zip",
+      "size": 117190995,
+      "sha256": "397877ba07c85c680812e74ec55ccf880dea218c97628a1373e872cacb4a9334",
+      "original_sha256": "06159acb3dfcb4118985ad2ef0a4f118be2a6e6bf5c04ff9ce0332994636980e",
+      "job": "https://github.com/jabrailkhalil/clickntranslate-components/actions/runs/40361445306/job/121707729521"
+    },
+    {
+      "id": "rapidocr-macos-x64-stable-r1",
+      "file": "rapidocr-macos-x64-ventura-runtime.zip",
+      "size": 164584852,
+      "sha256": "d8c2a4f37a7bdaf944e8d7cde428f99a41f7369979b5f4c33ac79edcf53d03bc",
+      "original_sha256": "d116b9c5863f7f6d344ffeb3749fdc3bb368d11afbe7b15c27f3f2304906fc8c",
+      "job": "https://github.com/jabrailkhalil/clickntranslate-components/actions/runs/40361445306/job/121707729598"
+    },
+    {
+      "id": "tesseract-linux-x64-stable-r1",
+      "file": "tesseract-linux-x64-layout-runtime.zip",
+      "size": 3666357,
+      "sha256": "cd20f00986764f43f3707278bc686edb43da72fd84e3c6b7af3def5b1d145789",
+      "original_sha256": "9e4151af16bf653da77e2341fc35968f96e09752179ddeb13245ffc734c6182f",
+      "job": "https://github.com/jabrailkhalil/clickntranslate-components/actions/runs/40361445306/job/121707729512"
+    },
+    {
+      "id": "tesseract-macos-arm64-stable-r1",
+      "file": "tesseract-macos-arm64-layout-runtime.zip",
+      "size": 2502055,
+      "sha256": "b87a22c9470627df82d2d7b023326d9796a1fc9318c60c09729814e38c92f80f",
+      "original_sha256": "3e7d71c5a344783abb647f2dac015397667a8c926adb47d19abe69a379d96a93",
+      "job": "https://github.com/jabrailkhalil/clickntranslate-components/actions/runs/40361445306/job/121707729664"
+    },
+    {
+      "id": "tesseract-macos-x64-stable-r1",
+      "file": "tesseract-macos-x64-layout-runtime.zip",
+      "size": 2732234,
+      "sha256": "1f0ca283c4028bc619d4a6cb14eab01450e8d42d6a03ab134a719220e1c705d3",
+      "original_sha256": "d8a8be589baa2faeae7d6227c30693a2c7be0db1704276b08da39fa2345bd845",
+      "job": "https://github.com/jabrailkhalil/clickntranslate-components/actions/runs/40361445306/job/121707729654"
+    },
+    {
+      "file": "leptonica-source.tar.gz",
+      "size": 13719323,
+      "sha256": "fa2b40c5caea96d1bb93a97486262aed8731b69ce25a84a6bf5d25323e33f631"
+    },
+    {
+      "file": "libpng-source.tar.gz",
+      "size": 1600400,
+      "sha256": "2540302a1844ad2b2b501977abecfa850f265f97b78f065a712ab4074a89f5b5"
+    },
+    {
+      "file": "tesseract-source.tar.gz",
+      "size": 1916037,
+      "sha256": "9218e62793116d42a9f6d14cd9348518b27f382096eea3d0f2d1a24616bb5884"
+    },
+    {
+      "file": "zlib-source.tar.gz",
+      "size": 1566911,
+      "sha256": "b99a0b86c0ba9360ec7e78c4f1e43b1cbdf1e6936c8fa0f6835c0cd694a495a1"
+    },
+    {
+      "file": "llama-source.tar.gz",
+      "size": 38557549,
+      "sha256": "78bf279e95fd362bcca9cfe5cf7a2296092c6ae6e2b52cb96c9266a46b3f767e"
+    }
+  ],
+  "binary_headers": {
+    "argos-linux-x64-runtime.zip": {
+      "native_files": 37,
+      "GLIBC": "2.27",
+      "GLIBCXX": "3.4.22",
+      "CXXABI": "1.3.11"
+    },
+    "argos-macos-arm64-runtime.zip": {
+      "native_files": 30,
+      "macos": "14.0.0",
+      "signed_objects": 30
+    },
+    "argos-macos-x64-ventura-runtime.zip": {
+      "native_files": 35,
+      "macos": "11.0.0",
+      "signed_objects": 10
+    },
+    "easyocr-linux-x64-runtime.zip": {
+      "native_files": 395,
+      "GLIBC": "2.28",
+      "GLIBCXX": "3.4.22",
+      "CXXABI": "1.3.11"
+    },
+    "easyocr-macos-arm64-runtime.zip": {
+      "native_files": 308,
+      "macos": "14.0.0",
+      "signed_objects": 308
+    },
+    "easyocr-macos-x64-ventura-runtime.zip": {
+      "native_files": 316,
+      "macos": "13.0.0",
+      "signed_objects": 142
+    },
+    "hymt-linux-x64-runtime.zip": {
+      "native_files": 1,
+      "GLIBC": "2.34"
+    },
+    "hymt-macos-arm64-runtime.zip": {
+      "native_files": 1,
+      "macos": "14.0.0",
+      "signed_objects": 1
+    },
+    "hymt-macos-x64-runtime.zip": {
+      "native_files": 1,
+      "macos": "13.0.0",
+      "signed_objects": 0
+    },
+    "rapidocr-linux-x64-runtime.zip": {
+      "native_files": 85,
+      "GLIBC": "2.28",
+      "GLIBCXX": "3.4.22",
+      "CXXABI": "1.3.11"
+    },
+    "rapidocr-macos-arm64-runtime.zip": {
+      "native_files": 129,
+      "macos": "14.0.0",
+      "signed_objects": 129
+    },
+    "rapidocr-macos-x64-ventura-runtime.zip": {
+      "native_files": 133,
+      "macos": "13.4.0",
+      "signed_objects": 101
+    },
+    "tesseract-linux-x64-layout-runtime.zip": {
+      "native_files": 1,
+      "GLIBC": "2.34"
+    },
+    "tesseract-macos-arm64-layout-runtime.zip": {
+      "native_files": 1,
+      "macos": "14.0.0",
+      "signed_objects": 1
+    },
+    "tesseract-macos-x64-layout-runtime.zip": {
+      "native_files": 1,
+      "macos": "13.0.0",
+      "signed_objects": 0
+    }
+  },
+  "cold_downloads": {
+    "job": "https://github.com/jabrailkhalil/clickntranslate-components/actions/runs/51159889118/job/158002073635",
+    "client": "6eb135c7285f4a208026c3387831932021050c0e",
+    "unique_objects": 168,
+    "bytes": 5107447104,
+    "sha256_and_size_checked": true
+  },
+  "local_component_tests": {
+    "platform": "Windows x64",
+    "passed": 265,
+    "qt": "offscreen with Windows system fonts"
+  },
+  "staged_client_check": {
+    "source_clients": [
+      {
+        "app": "1.8.3",
+        "stage": "stage",
+        "available": 20,
+        "languages": 852,
+        "unsupported_excluded": 45,
+        "from_revision": 4,
+        "to_revision": 5
+      },
+      {
+        "app": "1.8.4",
+        "stage": "stage",
+        "available": 20,
+        "languages": 852,
+        "unsupported_excluded": 45,
+        "from_revision": 4,
+        "to_revision": 5
+      }
+    ],
+    "method": "Fresh installation and update of an existing revision 4 cache with the application trust root. The picker is checked for each of the four platform targets. Language checks test file selection, not OCR output."
+  }
+}
