@@ -1,5 +1,5 @@
 """Verify the shipped client code and then reuse the cold store from the next client."""
-from contextlib import contextmanager
+from contextlib import contextmanager, nullcontext
 import functools
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 import json
@@ -67,7 +67,8 @@ def run():
     new = APP.parent / "next"
     for folder in (APP, new):
         print(folder.name, subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=folder, text=True))
-    with local_metadata() as urls:
+    production = os.environ.get("CNT_PUBLIC_CATALOG") == "1"
+    with (nullcontext({}) if production else local_metadata()) as urls:
         env = {**os.environ, **urls, "CLICKNTRANSLATE_COMPONENTS_DIR": str(WORK / "Components store"),
                "CLICKNTRANSLATE_COMPONENT_CHANNEL": "stable", "PYTHONDONTWRITEBYTECODE": "1"}
         for phase, cmd, app in [("install", [str(binary)], APP),
@@ -88,6 +89,7 @@ def run():
                                  ensure_ascii=False, indent=2), flush=True)
                 assert info["status"] == "passed" and len(info["engines"]) == 5
             else:
+                status.check_returncode()
                 raise RuntimeError(f"No {phase} report")
             status.check_returncode()
 

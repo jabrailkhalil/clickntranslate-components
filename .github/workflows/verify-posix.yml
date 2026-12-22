@@ -4,6 +4,11 @@ on:
     branches: [native-engine-delivery]
     paths: ['scripts/posix_qa/**', '.github/workflows/verify-posix.yml', 'verification/posix-r1/fixture.json']
   workflow_dispatch:
+    inputs:
+      production:
+        description: Use the live signed catalog with the application's embedded trust root
+        type: boolean
+        default: false
 permissions:
   contents: read
 jobs:
@@ -19,6 +24,7 @@ jobs:
     timeout-minutes: 50
     env:
       CNT_ARCH: ${{ matrix.arch }}
+      CNT_PUBLIC_CATALOG: ${{ inputs.production && '1' || '0' }}
       PYTHONUTF8: '1'
       PYTHONUNBUFFERED: '1'
     steps:

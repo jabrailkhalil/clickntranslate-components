@@ -981,109 +981,109 @@
         "https://github.com/jabrailkhalil/clickntranslate-components/releases/download/tesseract-windows-x64-native-stable-r2/tesseract-windows-x64-5.5.3-native-runtime.zip"
       ]
     },
-    "98174c71a67077ba0ea4e10078215a2a913caf0a0c8b0d11ee59d523a1a8b830": {
-      "size": 95976066,
-      "unpacked_size": 323699214,
+    "b87a22c9470627df82d2d7b023326d9796a1fc9318c60c09729814e38c92f80f": {
+      "size": 2502055,
+      "unpacked_size": 5393766,
       "urls": [
-        "https://github.com/jabrailkhalil/clickntranslate-components/releases/download/posix-engines-r1/argos-linux-x64-runtime.zip"
+        "https://github.com/jabrailkhalil/clickntranslate-components/releases/download/posix-engines-r2/tesseract-macos-arm64-layout-runtime.zip"
       ]
     },
-    "74e8810e7be9874b70065456b50f9055ff9f5e12973c9ec6144e9903adb44828": {
-      "size": 27398242,
-      "unpacked_size": 82576113,
+    "1f0ca283c4028bc619d4a6cb14eab01450e8d42d6a03ab134a719220e1c705d3": {
+      "size": 2732234,
+      "unpacked_size": 5661217,
       "urls": [
-        "https://github.com/jabrailkhalil/clickntranslate-components/releases/download/posix-engines-r1/argos-macos-arm64-runtime.zip"
+        "https://github.com/jabrailkhalil/clickntranslate-components/releases/download/posix-engines-r2/tesseract-macos-x64-layout-runtime.zip"
       ]
     },
-    "b8b34128fe5491612f764c878cbb23b279f8b193d7275fc42214967e71bc2813": {
-      "size": 39701917,
-      "unpacked_size": 142735620,
+    "cd20f00986764f43f3707278bc686edb43da72fd84e3c6b7af3def5b1d145789": {
+      "size": 3666357,
+      "unpacked_size": 8124744,
       "urls": [
-        "https://github.com/jabrailkhalil/clickntranslate-components/releases/download/posix-engines-r1/argos-macos-x64-runtime.zip"
-      ]
-    },
-    "70b8850937fc809791b34e4f4190ad0eeea87f6b67ebe905d2dcf4a90f66cb04": {
-      "size": 385881755,
-      "unpacked_size": 1285569890,
-      "urls": [
-        "https://github.com/jabrailkhalil/clickntranslate-components/releases/download/posix-engines-r1/easyocr-linux-x64-runtime.zip"
-      ]
-    },
-    "9ea7aa973d61ab9e7609d5b6966452a7aa5f8fb58fa0792566d51976d6907a38": {
-      "size": 243741429,
-      "unpacked_size": 876425999,
-      "urls": [
-        "https://github.com/jabrailkhalil/clickntranslate-components/releases/download/posix-engines-r1/easyocr-macos-arm64-runtime.zip"
-      ]
-    },
-    "7ac01d20f435b4c24310bc75b148a485f39ba87850723296e02c2da67e573a0e": {
-      "size": 303807458,
-      "unpacked_size": 1032699725,
-      "urls": [
-        "https://github.com/jabrailkhalil/clickntranslate-components/releases/download/posix-engines-r1/easyocr-macos-x64-runtime.zip"
-      ]
-    },
-    "8717b3c604edc56884069fb062e48f0189870994bc6a8111eee14f2cd3550766": {
-      "size": 9870331,
-      "unpacked_size": 21119688,
-      "urls": [
-        "https://github.com/jabrailkhalil/clickntranslate-components/releases/download/posix-engines-r1/hymt-linux-x64-runtime.zip"
+        "https://github.com/jabrailkhalil/clickntranslate-components/releases/download/posix-engines-r2/tesseract-linux-x64-layout-runtime.zip"
       ]
     },
     "d6eca77252faf21294c53e6431ae55884a5320aa3996e1fb4bf008b47a30401a": {
       "size": 8451235,
       "unpacked_size": 17932855,
       "urls": [
-        "https://github.com/jabrailkhalil/clickntranslate-components/releases/download/posix-engines-r1/hymt-macos-arm64-runtime.zip"
+        "https://github.com/jabrailkhalil/clickntranslate-components/releases/download/posix-engines-r2/hymt-macos-arm64-runtime.zip"
       ]
     },
     "ed90f14563f9205b9fc682ce3a90e1725240d93f41f30d386af3f7b5c35832a4": {
       "size": 8528618,
       "unpacked_size": 18387912,
       "urls": [
-        "https://github.com/jabrailkhalil/clickntranslate-components/releases/download/posix-engines-r1/hymt-macos-x64-runtime.zip"
+        "https://github.com/jabrailkhalil/clickntranslate-components/releases/download/posix-engines-r2/hymt-macos-x64-runtime.zip"
       ]
     },
-    "237317a11aec808151808ba80b13829427cad46345325e4b866f03a4843f2bb9": {
-      "size": 176075424,
-      "unpacked_size": 463741740,
+    "8717b3c604edc56884069fb062e48f0189870994bc6a8111eee14f2cd3550766": {
+      "size": 9870331,
+      "unpacked_size": 21119688,
       "urls": [
-        "https://github.com/jabrailkhalil/clickntranslate-components/releases/download/posix-engines-r1/rapidocr-linux-x64-runtime.zip"
+        "https://github.com/jabrailkhalil/clickntranslate-components/releases/download/posix-engines-r2/hymt-linux-x64-runtime.zip"
+      ]
+    },
+    "74e8810e7be9874b70065456b50f9055ff9f5e12973c9ec6144e9903adb44828": {
+      "size": 27398242,
+      "unpacked_size": 82576113,
+      "urls": [
+        "https://github.com/jabrailkhalil/clickntranslate-components/releases/download/posix-engines-r2/argos-macos-arm64-runtime.zip"
+      ]
+    },
+    "8a98ac891b3d788dda8e930e3d893c70ddd675909d4310cc62ffef34fef25d83": {
+      "size": 55374549,
+      "unpacked_size": 175363795,
+      "urls": [
+        "https://github.com/jabrailkhalil/clickntranslate-components/releases/download/posix-engines-r2/argos-macos-x64-ventura-runtime.zip"
+      ]
+    },
+    "98174c71a67077ba0ea4e10078215a2a913caf0a0c8b0d11ee59d523a1a8b830": {
+      "size": 95976066,
+      "unpacked_size": 323699214,
+      "urls": [
+        "https://github.com/jabrailkhalil/clickntranslate-components/releases/download/posix-engines-r2/argos-linux-x64-runtime.zip"
       ]
     },
     "397877ba07c85c680812e74ec55ccf880dea218c97628a1373e872cacb4a9334": {
       "size": 117190995,
       "unpacked_size": 305343789,
       "urls": [
-        "https://github.com/jabrailkhalil/clickntranslate-components/releases/download/posix-engines-r1/rapidocr-macos-arm64-runtime.zip"
+        "https://github.com/jabrailkhalil/clickntranslate-components/releases/download/posix-engines-r2/rapidocr-macos-arm64-runtime.zip"
       ]
     },
-    "000378f51ed718ee7ce544d6662565261b8d673b6fcade4c8ba4aaff73b54e5d": {
-      "size": 143333319,
-      "unpacked_size": 391367127,
+    "d8c2a4f37a7bdaf944e8d7cde428f99a41f7369979b5f4c33ac79edcf53d03bc": {
+      "size": 164584852,
+      "unpacked_size": 423995302,
       "urls": [
-        "https://github.com/jabrailkhalil/clickntranslate-components/releases/download/posix-engines-r1/rapidocr-macos-x64-runtime.zip"
+        "https://github.com/jabrailkhalil/clickntranslate-components/releases/download/posix-engines-r2/rapidocr-macos-x64-ventura-runtime.zip"
       ]
     },
-    "d75582f77840ce972798b1a216bc2846f63a390b2659afd3e40c6f924e095d5f": {
-      "size": 3398029,
-      "unpacked_size": 8120984,
+    "237317a11aec808151808ba80b13829427cad46345325e4b866f03a4843f2bb9": {
+      "size": 176075424,
+      "unpacked_size": 463741740,
       "urls": [
-        "https://github.com/jabrailkhalil/clickntranslate-components/releases/download/posix-engines-r1/tesseract-linux-x64-runtime.zip"
+        "https://github.com/jabrailkhalil/clickntranslate-components/releases/download/posix-engines-r2/rapidocr-linux-x64-runtime.zip"
       ]
     },
-    "aebd5d5a5135769d5a741e9b2e6885e983325fe372e94d1ee9f6a6d31ecf6309": {
-      "size": 2360328,
-      "unpacked_size": 5390006,
+    "9ea7aa973d61ab9e7609d5b6966452a7aa5f8fb58fa0792566d51976d6907a38": {
+      "size": 243741429,
+      "unpacked_size": 876425999,
       "urls": [
-        "https://github.com/jabrailkhalil/clickntranslate-components/releases/download/posix-engines-r1/tesseract-macos-arm64-runtime.zip"
+        "https://github.com/jabrailkhalil/clickntranslate-components/releases/download/posix-engines-r2/easyocr-macos-arm64-runtime.zip"
       ]
     },
-    "d8cd994680ac1b6c50835dc2774a4396d9b815370f4c6d69c159472e131c1012": {
-      "size": 2565968,
-      "unpacked_size": 5657455,
+    "feea6e87dd9010043601134b9efc0f9fd7cac48b0657503eab383af067f51c85": {
+      "size": 342912954,
+      "unpacked_size": 1060872971,
       "urls": [
-        "https://github.com/jabrailkhalil/clickntranslate-components/releases/download/posix-engines-r1/tesseract-macos-x64-runtime.zip"
+        "https://github.com/jabrailkhalil/clickntranslate-components/releases/download/posix-engines-r2/easyocr-macos-x64-ventura-runtime.zip"
+      ]
+    },
+    "70b8850937fc809791b34e4f4190ad0eeea87f6b67ebe905d2dcf4a90f66cb04": {
+      "size": 385881755,
+      "unpacked_size": 1285569890,
+      "urls": [
+        "https://github.com/jabrailkhalil/clickntranslate-components/releases/download/posix-engines-r2/easyocr-linux-x64-runtime.zip"
       ]
     }
   },
@@ -3035,7 +3035,7 @@
       "channel": "stable",
       "os": "macos",
       "arch": "x86_64",
-      "min_os": "13",
+      "min_os": "13.4",
       "app": ">=1.8.3,<2",
       "upstream": "1.11.0",
       "backend": "CTranslate2 4.8.2 CPU",
@@ -3086,7 +3086,7 @@
       "model_index": "argosopentech/argospm-index@ff90de60728f7c1338ff6b75974e4c89b2442d22",
       "files": [
         {
-          "sha256": "b8b34128fe5491612f764c878cbb23b279f8b193d7275fc42214967e71bc2813",
+          "sha256": "8a98ac891b3d788dda8e930e3d893c70ddd675909d4310cc62ffef34fef25d83",
           "kind": "zip",
           "destination": "runtime"
         }
@@ -3094,8 +3094,9 @@
       "validation": {
         "native_candidate": true,
         "frozen_application": false,
-        "native_executable_bytes_unchanged": true,
-        "upstream_notices_retained": true
+        "native_executable_bytes_unchanged": false,
+        "upstream_notices_retained": true,
+        "compatibility_wheel": "c6342f54c67093cae5c0227eb0eb772fdb79f2a2c37a6eb278b9909ee06aa356"
       },
       "redistribution_review": true,
       "isolated_python": true
@@ -3708,11 +3709,11 @@
       "channel": "stable",
       "os": "macos",
       "arch": "x86_64",
-      "min_os": "13",
+      "min_os": "13.4",
       "app": ">=1.8.3,<2",
       "python": "runtime/python/bin/python3.12",
       "worker": "runtime/python/lib/python3.12/site-packages/ocr_worker.py",
-      "upstream": "EasyOCR 1.7.2 / Torch 2.14.1 CPU / torchvision 0.29.1 CPU",
+      "upstream": "EasyOCR 1.7.2 / Torch 2.2.2 / torchvision 0.17.2",
       "languages": [
         "arabic",
         "bengali",
@@ -3845,7 +3846,7 @@
       },
       "files": [
         {
-          "sha256": "7ac01d20f435b4c24310bc75b148a485f39ba87850723296e02c2da67e573a0e",
+          "sha256": "feea6e87dd9010043601134b9efc0f9fd7cac48b0657503eab383af067f51c85",
           "kind": "zip",
           "destination": "runtime"
         },
@@ -3992,8 +3993,9 @@
       "validation": {
         "native_candidate": true,
         "frozen_application": false,
-        "native_executable_bytes_unchanged": true,
-        "upstream_notices_retained": true
+        "native_executable_bytes_unchanged": false,
+        "upstream_notices_retained": true,
+        "compatibility_wheel": "35c3a56d2ef83efc372eaec584314bd0ef2e2f0d2adb21c55e6ad5b344c0dcb8"
       },
       "redistribution_review": true,
       "isolated_python": true
@@ -4182,7 +4184,7 @@
       "channel": "stable",
       "os": "macos",
       "arch": "x86_64",
-      "min_os": "13",
+      "min_os": "13.4",
       "app": ">=1.8.3,<2",
       "runtime": "native",
       "executable": "runtime/bin/llama-cli",
@@ -4474,7 +4476,7 @@
       "channel": "stable",
       "os": "macos",
       "arch": "x86_64",
-      "min_os": "13",
+      "min_os": "13.4",
       "app": ">=1.8.3,<2",
       "python": "runtime/python/bin/python3.12",
       "worker": "runtime/python/lib/python3.12/site-packages/ocr_worker.py",
@@ -4515,7 +4517,7 @@
       ],
       "files": [
         {
-          "sha256": "000378f51ed718ee7ce544d6662565261b8d673b6fcade4c8ba4aaff73b54e5d",
+          "sha256": "d8c2a4f37a7bdaf944e8d7cde428f99a41f7369979b5f4c33ac79edcf53d03bc",
           "kind": "zip",
           "destination": "runtime"
         },
@@ -4558,8 +4560,9 @@
       "validation": {
         "native_candidate": true,
         "frozen_application": false,
-        "native_executable_bytes_unchanged": true,
-        "upstream_notices_retained": true
+        "native_executable_bytes_unchanged": false,
+        "upstream_notices_retained": true,
+        "compatibility_wheel": "c6342f54c67093cae5c0227eb0eb772fdb79f2a2c37a6eb278b9909ee06aa356"
       },
       "redistribution_review": true,
       "isolated_python": true
@@ -5578,7 +5581,7 @@
       "files": [
         {
           "kind": "zip",
-          "sha256": "d75582f77840ce972798b1a216bc2846f63a390b2659afd3e40c6f924e095d5f",
+          "sha256": "cd20f00986764f43f3707278bc686edb43da72fd84e3c6b7af3def5b1d145789",
           "destination": "runtime"
         }
       ],
@@ -5586,7 +5589,8 @@
         "native_candidate": true,
         "frozen_application": false,
         "native_executable_bytes_unchanged": true,
-        "upstream_notices_retained": true
+        "upstream_notices_retained": true,
+        "includes_tessdata_configs": true
       },
       "redistribution_review": true,
       "libc": {
@@ -6608,7 +6612,7 @@
       "files": [
         {
           "kind": "zip",
-          "sha256": "aebd5d5a5135769d5a741e9b2e6885e983325fe372e94d1ee9f6a6d31ecf6309",
+          "sha256": "b87a22c9470627df82d2d7b023326d9796a1fc9318c60c09729814e38c92f80f",
           "destination": "runtime"
         }
       ],
@@ -6616,7 +6620,8 @@
         "native_candidate": true,
         "frozen_application": false,
         "native_executable_bytes_unchanged": true,
-        "upstream_notices_retained": true
+        "upstream_notices_retained": true,
+        "includes_tessdata_configs": true
       },
       "redistribution_review": true
     },
@@ -6628,7 +6633,7 @@
       "channel": "stable",
       "os": "macos",
       "arch": "x86_64",
-      "min_os": "13",
+      "min_os": "13.4",
       "app": ">=1.8.3,<2",
       "upstream": "5.5.3 source build",
       "runtime": "native",
@@ -7634,7 +7639,7 @@
       "files": [
         {
           "kind": "zip",
-          "sha256": "d8cd994680ac1b6c50835dc2774a4396d9b815370f4c6d69c159472e131c1012",
+          "sha256": "1f0ca283c4028bc619d4a6cb14eab01450e8d42d6a03ab134a719220e1c705d3",
           "destination": "runtime"
         }
       ],
@@ -7642,7 +7647,8 @@
         "native_candidate": true,
         "frozen_application": false,
         "native_executable_bytes_unchanged": true,
-        "upstream_notices_retained": true
+        "upstream_notices_retained": true,
+        "includes_tessdata_configs": true
       },
       "redistribution_review": true
     }

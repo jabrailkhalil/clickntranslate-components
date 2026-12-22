@@ -26,6 +26,8 @@ def exercise(main, ocr, image, report, path):
     assert report["frozen"] is cold
     assert report["target"]["arch"] == os.environ["CNT_ARCH"]
     url = os.environ.get("CNT_FIXTURE_URL")
+    report["catalog"] = "fixture" if url else "production"
+    assert bool(url) != (os.environ["CNT_PUBLIC_CATALOG"] == "1")
     if url:
         def load_catalog(store):
             return trusted_catalog(store, metadata_url=url+"metadata/", target_url=url+"targets/",
@@ -67,6 +69,15 @@ def exercise(main, ocr, image, report, path):
                 lines = ocr._recognize_image_layout(image.copy(), engine, "en")
                 value = " ".join(line[4] for line in lines)
                 assert "OCR" in value.upper(), (engine, value)
+                assert all(line[2] > 0 and line[3] > 0 for line in lines)
+                if engine == "tesseract":
+                    data = active["folder"] / "runtime/tessdata"
+                    for config in ("tsv", "txt"):
+                        assert (data / "configs" / config).is_file()
+                    plain = managed.recognize_tesseract(
+                        image.copy(), active["command"][0], data, "eng", 6)
+                    assert "OCR" in plain.upper(), plain
+                    result["plain"] = plain.strip()
             else:
                 phrase = "Hello, world!"
                 if engine == "argos":
