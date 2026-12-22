@@ -1,0 +1,88 @@
+name: Check Linux and Mac engine delivery
+on:
+  push:
+    branches: [native-engine-delivery]
+    paths: ['scripts/posix_qa/**', '.github/workflows/verify-posix.yml', 'verification/posix-r1/fixture.json']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {os: linux, arch: x86_64, runner: ubuntu-24.04}
+          - {os: macos, arch: arm64, runner: macos-15}
+          - {os: macos, arch: x86_64, runner: macos-15-intel}
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 50
+    env:
+      CNT_ARCH: ${{ matrix.arch }}
+      PYTHONUTF8: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: components
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: jabrailkhalil/clickntranslate
+          ref: 6eb135c7285f4a208026c3387831932021050c0e
+          path: application
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: jabrailkhalil/clickntranslate
+          ref: 94ef021f3ac9af121a063f8dcf5a945f1749e0d5
+          path: next
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: application/tools/requirements/${{ matrix.os }}.txt
+      - name: Install Linux test dependencies
+        if: runner.os == 'Linux'
+        working-directory: application
+        run: |
+          bash ../next/tools/qa_ubuntu_packages.sh xvfb tesseract-ocr tesseract-ocr-eng fonts-dejavu-core \
+            libegl1 libgl1 libxcb-icccm4 libxcb-image0 libxcb-keysyms1 libxcb-render-util0 \
+            libxcb-shape0 libxcb-xinerama0 libxcb-util1 libxcb-cursor0 libxkbcommon-x11-0
+          python -m venv .venv-linux
+          .venv-linux/bin/python -m pip install -U pip
+          .venv-linux/bin/python -m pip install -r tools/requirements/linux.txt 'pyinstaller>=6.16,<7'
+          .venv-linux/bin/python -m pip install --no-deps 'argostranslate~=1.11.0'
+      - name: Install Mac test dependencies
+        if: runner.os == 'macOS'
+        working-directory: application
+        run: bash tools/setup_macos_env.sh
+      - name: Freeze the isolated QA entry using the application specification
+        working-directory: application
+        run: |
+          set -euo pipefail
+          PY=.venv-${{ matrix.os }}/bin/python
+          "$PY" ../components/scripts/posix_qa/run.py instrument
+          if [[ "$RUNNER_OS" == 'macOS' ]]; then
+            mkdir -p build/macos
+            "$PY" -c "from PIL import Image; Image.open('src/icons/icon.png').convert('RGBA').save('build/macos/icon.icns')"
+          fi
+          "$PY" tools/prepare_rapidocr_models.py
+          "$PY" -m PyInstaller --log-level WARN --noconfirm --clean tools/packaging/ClicknTranslate-${{ matrix.os }}.spec
+      - name: Install and run the real engines, then reopen the same store
+        working-directory: application
+        run: |
+          PY=.venv-${{ matrix.os }}/bin/python
+          if [[ "$RUNNER_OS" == 'Linux' ]]; then
+            xvfb-run -a -s '-screen 0 1920x1080x24' "$PY" ../components/scripts/posix_qa/run.py
+          else
+            "$PY" ../components/scripts/posix_qa/run.py
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: delivery-${{ matrix.os }}-${{ matrix.arch }}
+          path: ${{ runner.temp }}/ClicknTranslate-QA/results/
+          if-no-files-found: warn
+          retention-days: 7
